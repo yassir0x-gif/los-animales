@@ -8,9 +8,25 @@ Tienen cráneo.
 
 ![Dos monos](monos.jpg)
 
+- **Piel:** generalmente cubierta de pelo.
+- **Respiración:** mediante pulmones.
+- **Alimentación de las crías:** toman leche de las glándulas mamarias.
+- **Reproducción:** la mayoría son vivíparos.
+- **Temperatura corporal:** mantienen una temperatura relativamente constante.
+- **Ejemplos:** monos, perros y ballenas.
+
+
+
 ### Reptiles
 
+- **Piel:** seca y cubierta de escamas.
+- **Respiración:** mediante pulmones.
+- **Reproducción:** la mayoría son ovíparos.
+- **Temperatura corporal:** depende del ambiente; son ectotermos.
+- **Ejemplos:** serpientes, lagartos y tortugas.
+
 [Visita el zoo de Barcelona](https://zoobarcelona.cat/es)
+
 
 ### Peces
 
@@ -26,12 +42,12 @@ Aves es una clase de animales vertebrados homeotermos con los miembros anteriore
 
 ### Anfibios
 
-- **Metamorfosis:**
-- **Piel húmeda y desnuda:**
-- **Respiración:** branquias y los adultos suelen usar pulmones y la piel.
-- **Reproducción:** Son ovíparos.
-- **Sangre fría (ectotermos)**
-
+- **Metamorfosis:** muchos pasan de una larva acuática a un adulto.
+- **Piel:** húmeda y desnuda, sin escamas.
+- **Respiración:** las larvas suelen tener branquias; muchos adultos utilizan pulmones y la piel.
+- **Reproducción:** la mayoría son ovíparos y ponen huevos en el agua.
+- **Temperatura corporal:** depende del ambiente; son ectotermos.
+- **Ejemplos:** ranas, sapos y salamandras.
 ## Invertebrados
 
 No tienen cráneo.
