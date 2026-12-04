@@ -50,6 +50,22 @@ Aves es una clase de animales vertebrados homeotermos con los miembros anteriore
 - **Ejemplos:** ranas, sapos y salamandras.
 ## Invertebrados
 
-No tienen cráneo.
+No tienen cráneo ni columna vertebral.
+
+- **Cuerpo:** algunos tienen el cuerpo blando; otros poseen un exoesqueleto.
+- **Hábitat:** viven en ambientes terrestres y acuáticos.
+- **Reproducción:** la mayoría son ovíparos.
+- **Ejemplos:** mariposas, arañas, caracoles, pulpos y medusas.
+
+### Principales grupos
+
+| Grupo | Ejemplos |
+| --- | --- |
+| Artrópodos | Insectos, arañas y cangrejos |
+| Moluscos | Caracoles, almejas y pulpos |
+| Anélidos | Lombrices y sanguijuelas |
+| Equinodermos | Estrellas y erizos de mar |
+| Cnidarios | Medusas y corales |
+| Poríferos | Esponjas de mar |
 
 ${\color{red}\text{Texto rojo}}$
