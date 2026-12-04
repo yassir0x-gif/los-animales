@@ -1,9 +1,3 @@
-1. Crea el repo en GitHub.
-2. Clónalo en tu equipo.
-3. Genera el documento `README.md`.
-4. Comitea los cambios.
-5. Pushea los cambios a GitHub.
-
 # Los animales
 
 ## Vertebrados
@@ -11,6 +5,8 @@
 Tienen cráneo.
 
 ### Mamíferos
+
+![Dos monos](monos.jpg)
 
 ### Reptiles
 
